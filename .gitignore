@@ -1,0 +1,39 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# MT5 runtime data
+MT5_INSTANCES/
+MT5_TEMPLATE/
+
+# Logs
+logs/
+*.log
+
+# Redis local data
+redis/*.rdb
+redis/*.aof
+redis/dump.rdb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Claude Code session data
+.claude/
